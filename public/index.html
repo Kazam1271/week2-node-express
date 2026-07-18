@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Week 2 API!</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #b91c1c, #1f1f1f);
+      color: #fff;
+      padding: 24px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 640px;
+      width: 100%;
+      backdrop-filter: blur(8px);
+    }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    p.tag { color: #f3c6c6; margin-bottom: 24px; }
+    h2 { font-size: 1.1rem; margin: 20px 0 10px; }
+    ul { list-style: none; }
+    li {
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9rem;
+    }
+    .method { font-weight: 700; color: #ffd7d7; }
+    footer { margin-top: 24px; font-size: 0.8rem; color: #d9b8b8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>My Week 2 API!</h1>
+    <p class="tag">BeTechFied &middot; Express + Node.js</p>
+
+    <h2>Available Endpoints</h2>
+    <ul>
+      <li><span class="method">GET</span> / &rarr; this page</li>
+      <li><span class="method">POST</span> /user &rarr; { name, email } &rarr; "Hello, [name]!"</li>
+      <li><span class="method">GET</span> /user/:id &rarr; "User [id] profile"</li>
+    </ul>
+
+    <footer>Week 2 &mdash; Build &amp; Deploy Your API</footer>
+  </div>
+</body>
+</html>
